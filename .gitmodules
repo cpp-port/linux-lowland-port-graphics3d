@@ -1,0 +1,8 @@
+[submodule "ktx"]
+	path = ktx
+	url = ../ktx
+	branch = main
+[submodule "glad"]
+	path = glad
+	url = ../../ca2/glad_3.1
+	branch = main
